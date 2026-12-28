@@ -28,6 +28,8 @@ This repo is public, so this file has no spoilers. Never add boss names, surpris
 - Search for a name before adding it. Everything shares one scope, and clashes have caused bugs.
 - Anything a boss hides or moves on screen must be restored when the fight ends, including when the player dies or quits.
 - Respect the reduced motion setting.
+- The website build turns on optional playtest reports (`PTON`), sent to a Netlify form defined in `site/__forms.html`. They must stay off until the player says yes, and the privacy page must match what is sent.
+- A spare copy of each save is kept under `dt-backup-*`. Never write to it anywhere else.
 
 ## Before every update
 1. Check that the script parses (`node --check` on the contents of the script tag).

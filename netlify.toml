@@ -5,3 +5,21 @@
   for = "/index.html"
   [headers.values]
     Cache-Control = "no-cache"
+
+# nobody else gets to show the game inside their own page
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    Content-Security-Policy = "frame-ancestors 'none'"
+    X-Content-Type-Options = "nosniff"
+
+[[headers]]
+  for = "/version.txt"
+  [headers.values]
+    Cache-Control = "no-store"
+
+[[headers]]
+  for = "/"
+  [headers.values]
+    Cache-Control = "no-cache"

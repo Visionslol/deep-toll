@@ -34,6 +34,7 @@ s=s[:i]+"<script>{const f=()=>{const b=document.querySelector('iframe'),r=b&&b.g
 open(O+'index.html','w').write(s)
 F='kind name who version when boss mode weapon result seconds dots_left tries hits ended_by perfect blocks early late no_press red_hit slow_percent screen feel'.split()
 open(O+'__forms.html','w').write('<!DOCTYPE html><html><body><form name="playtest" data-netlify="true" hidden><input type="hidden" name="form-name" value="playtest">'+''.join(f'<input type="text" name="{x}">' for x in F)+'<textarea name="note"></textarea></form></body></html>')
+open(O+'version.txt','w').write(re.search(r"PTV='(v\d+)'",s).group(1)+'\n')
 open(O+'app.webmanifest','w').write('{"name":"Deep Toll","short_name":"Deep Toll","start_url":".","display":"fullscreen","orientation":"portrait","background_color":"#04222a","theme_color":"#04222a","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}')
 z=zipfile.ZipFile('/home/claude/Deep Toll website.zip','w',zipfile.ZIP_DEFLATED)
 for x in sorted(os.listdir(O)):z.write(O+x,x)

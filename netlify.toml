@@ -23,3 +23,9 @@
   for = "/"
   [headers.values]
     Cache-Control = "no-cache"
+
+# songs never change under the same name, so nobody downloads one twice
+[[headers]]
+  for = "/m/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

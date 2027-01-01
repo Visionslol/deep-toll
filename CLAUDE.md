@@ -9,6 +9,8 @@ This repo is public, so this file has no spoilers. Never add boss names, surpris
 - A quick sketch in the game's own art style, before building something big, saves a lot of time.
 - Update the private test version first. Change the public page or the website only after the owner says yes to that update.
 
+- Every push to main puts the website live and costs 15 of the 300 free Netlify credits a month. The owner wants act updates only: push once a whole act is finished and they say yes, not for single fixes. Batch changes: one push for many fixes, never a push for notes alone, and check everything before pushing.
+
 ## Design rules
 - Every boss teaches a new mechanic, and should feel alive, desperate and different from the others.
 - Frightening beats silly. Avoid cliches.
